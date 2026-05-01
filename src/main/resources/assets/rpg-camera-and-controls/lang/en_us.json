@@ -6,5 +6,6 @@
   "key.rpg.strafe_right": "Strafe Right",
   "key.rpg.drop_item": "Drop Item",
   "key.rpg.open_inventory": "Open Inventory",
-  "key.rpg.toggle_zoom": "Toggle Zoom"
+  "key.rpg.toggle_zoom": "Toggle Zoom",
+  "key.rpg.free_view": "Free view"
 }

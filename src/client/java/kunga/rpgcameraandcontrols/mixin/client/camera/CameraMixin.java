@@ -12,6 +12,7 @@ import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 import kunga.rpgcameraandcontrols.camera.RpgCamera;
+import kunga.rpgcameraandcontrols.input.Keybinds;
 import kunga.rpgcameraandcontrols.util.ClientUtil;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.render.Camera;
@@ -92,7 +93,10 @@ public final class CameraMixin {
                 return;
             }
         }
-
+        
+        if (!Keybinds.freeViewKeyIsPressed()){
+            client.player.setYaw(camYawDeg);
+        }
         this.accessor.invokeSetPos(desired.x, desired.y, desired.z);
     }
 }

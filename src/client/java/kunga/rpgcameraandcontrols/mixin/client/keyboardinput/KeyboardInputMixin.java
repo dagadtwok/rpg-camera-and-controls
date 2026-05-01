@@ -40,10 +40,10 @@ public final class KeyboardInputMixin {
         RpgPlayerInput.setMovement(
             options.forwardKey.isPressed(),
             options.backKey.isPressed(),
-            Keybinds.strafeLeftKeyIsPressed(client),
-            Keybinds.turnLeftKeyIsPressed(client),
-            Keybinds.strafeRightKeyIsPressed(client),
-            Keybinds.turnRightKeyIsPressed(client),
+            Keybinds.strafeLeftKeyIsPressed(),
+            Keybinds.turnLeftKeyIsPressed(),
+            Keybinds.strafeRightKeyIsPressed(),
+            Keybinds.turnRightKeyIsPressed(),
             options.jumpKey.isPressed(),
             options.sneakKey.isPressed(),
             options.sprintKey.isPressed()
